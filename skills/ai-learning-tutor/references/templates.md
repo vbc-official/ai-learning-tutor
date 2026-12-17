@@ -1,12 +1,12 @@
-# Templates & Worked Example — AI Learning Tutor (AI-20)
+# Templates & Worked Example - AI Learning Tutor
 
-## Template 1: Giáo án Cá nhân hóa 1 Phiên học (30–45 phút)
+## Template 1: Giáo án Cá nhân hóa 1 Phiên học (30-45 phút)
 
 ```markdown
 ### 1. Chẩn đoán & Mục tiêu (Bloom's Taxonomy)
 - **Trình độ mục tiêu**: [Mất gốc / Cơ bản / Nâng cao]
 - **Kiến thức nền cần có**: [Khái niệm A, B]
-- **Câu hỏi chẩn đoán nhanh**: [1–3 câu kiểm tra nền tảng]
+- **Câu hỏi chẩn đoán nhanh**: [1-3 câu kiểm tra nền tảng]
 - **Mục tiêu sau buổi học**:
   - *Hiểu (Understand)*: Giải thích được [khái niệm] bằng lời của mình.
   - *Vận dụng (Apply)*: Giải được [dạng bài tập] trong ngữ cảnh mới.
@@ -40,7 +40,7 @@
   - *Hiểu*: Phân biệt được **điều kiện dừng (base case)** và **bước đệ quy (recursive step)**.
   - *Vận dụng*: Viết được hàm đệ quy tính tổng hoặc giai thừa $n!$.
 - **Giải thích Feynman**:
-  - Hãy tưởng tượng bạn đứng trong rạp chiếu phim tối và muốn biết mình ngồi ở hàng thứ mấy. Thay vì tự đếm, bạn hỏi người ngồi ngay trước mình: *"Anh/chị ở hàng mấy?"*. Người đó lại hỏi người phía trước nữa, cho đến khi gặp người ngồi ở **hàng số 1** (người này biết chắc chắn mình ở hàng 1 — đây là **điều kiện dừng**). Sau đó từng người cộng thêm 1 rồi báo ngược lại cho đến bạn!
+  - Hãy tưởng tượng bạn đứng trong rạp chiếu phim tối và muốn biết mình ngồi ở hàng thứ mấy. Thay vì tự đếm, bạn hỏi người ngồi ngay trước mình: *"Anh/chị ở hàng mấy?"*. Người đó lại hỏi người phía trước nữa, cho đến khi gặp người ngồi ở **hàng số 1** (người này biết chắc chắn mình ở hàng 1 - đây là **điều kiện dừng**). Sau đó từng người cộng thêm 1 rồi báo ngược lại cho đến bạn!
   - **Định nghĩa chuẩn**: Đệ quy là kỹ thuật một hàm tự gọi lại chính nó trên bài toán con nhỏ hơn cho đến khi chạm điều kiện dừng.
   - **Ngộ nhận thường gặp**: Quên viết điều kiện dừng hoặc bước đệ quy không tiến gần về điều kiện dừng, khiến hàm tự gọi vô hạn và gây tràn bộ nhớ (Stack Overflow).
 - **Bài tập Active Recall**:

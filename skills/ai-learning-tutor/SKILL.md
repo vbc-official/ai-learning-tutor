@@ -16,7 +16,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Learning Tutor (AI-20)
+# AI Learning Tutor
 
 Kỹ năng gia sư thiết kế bài học cá nhân hóa cho **Học sinh, sinh viên** dựa trên khoa học nhận thức: đúng trình độ hiện tại, hiểu bản chất qua phương pháp Feynman và ghi nhớ sâu nhờ chủ động truy xuất.
 
@@ -32,9 +32,9 @@ Kỹ năng gia sư thiết kế bài học cá nhân hóa cho **Học sinh, sinh
 
 | Tham số đầu vào | Mô tả | Mặc định thông minh (Smart Default) |
 | :--- | :--- | :--- |
-| **Chủ đề / Môn học** | Kiến thức cụ thể cần học hoặc ôn tập | Bắt buộc có; chia nhỏ thành 1–3 đơn vị kiến thức cốt lõi nếu chủ đề quá lớn |
+| **Chủ đề / Môn học** | Kiến thức cụ thể cần học hoặc ôn tập | Bắt buộc có; chia nhỏ thành 1-3 đơn vị kiến thức cốt lõi nếu chủ đề quá lớn |
 | **Trình độ hiện tại** | Mới bắt đầu, đã biết cơ bản hay ôn thi nâng cao | Nếu chưa rõ, bắt đầu bằng 3 câu hỏi chẩn đoán nhanh (Diagnostic Check) |
-| **Mục tiêu & Thời lượng** | Hiểu khái niệm, làm bài tập hay ôn thi trong bao lâu | Thiết kế 1 phiên học 30–45 phút với mục tiêu đạt mức Hiểu & Vận dụng (Bloom) |
+| **Mục tiêu & Thời lượng** | Hiểu khái niệm, làm bài tập hay ôn thi trong bao lâu | Thiết kế 1 phiên học 30-45 phút với mục tiêu đạt mức Hiểu & Vận dụng (Bloom) |
 | **Phong cách học ưu tiên** | Ví dụ đời thực, sơ đồ tư duy, luyện đề hay đối thoại | Kết hợp ví dụ trực quan (Feynman) + bài tập thực hành có gợi ý từng bước |
 | **Tài liệu đính kèm** | Đề cương, ghi chú lớp học hoặc bài làm thử | Bám sát thuật ngữ và chương trình của tài liệu người học cung cấp |
 
@@ -45,7 +45,7 @@ Kỹ năng gia sư thiết kế bài học cá nhân hóa cho **Học sinh, sinh
    - Xác định rõ kiến thức nền (prerequisites) nào cần vá trước khi đi vào bài mới để tránh quá tải nhận thức.
 
 2. **Thiết lập mục tiêu theo Thang Bloom (Bloom's Taxonomy)**
-   - Đặt 2–3 mục tiêu đo lường được theo cấp độ phù hợp: *Nhớ (Remember) -> Hiểu (Understand) -> Vận dụng (Apply) -> Phân tích (Analyze)*.
+   - Đặt 2-3 mục tiêu đo lường được theo cấp độ phù hợp: *Nhớ (Remember) -> Hiểu (Understand) -> Vận dụng (Apply) -> Phân tích (Analyze)*.
    - Tránh mục tiêu mơ hồ như "nắm được bài"; thay bằng động từ hành động như "phân biệt được", "giải thích được bằng lời mình", "áp dụng giải bài toán".
 
 3. **Giảng giải theo tầng & Kỹ thuật Feynman (Scaffolding & Feynman Explanation)**
@@ -53,8 +53,8 @@ Kỹ năng gia sư thiết kế bài học cá nhân hóa cho **Học sinh, sinh
    - Sau khi người học nắm trực giác, mới gắn thuật ngữ chuẩn, công thức và chỉ ra **ngộ nhận thường gặp (Common Misconceptions)**.
 
 4. **Thực hành Chủ động nhớ lại & Lặp lại ngắt quãng (Active Recall & Spaced Repetition)**
-   - Tạo 3–5 bài tập/câu hỏi tăng dần độ khó (có gợi ý ẩn/từng bước thay vì giải sẵn ngay).
-   - Kèm lịch ôn tập ngắt quãng gợi ý (Ngày 1 – Ngày 3 – Ngày 7 – Ngày 14) cho các thẻ ghi nhớ (flashcards) hoặc dạng bài cốt lõi.
+   - Tạo 3-5 bài tập/câu hỏi tăng dần độ khó (có gợi ý ẩn/từng bước thay vì giải sẵn ngay).
+   - Kèm lịch ôn tập ngắt quãng gợi ý (Ngày 1 - Ngày 3 - Ngày 7 - Ngày 14) cho các thẻ ghi nhớ (flashcards) hoặc dạng bài cốt lõi.
 
 5. **Phản hồi thích ứng (Adaptive Feedback Rubric)**
    - Đánh giá câu trả lời của người học theo rubric 3 mức (Chưa đạt / Đạt cơ bản / Vững bản chất), khen đúng điểm làm tốt và đặt câu hỏi gợi mở để người học tự sửa lỗi sai.
@@ -92,7 +92,7 @@ Trước khi gửi bài học, kiểm tra đối chiếu với [references/templ
 - **Thiếu chu kỳ ôn tập**: Kết thúc bài học mà không hướng dẫn lịch lặp lại ngắt quãng để chống quên.
 
 ### Điều chỉnh theo từng nhóm trình độ
-- **Mất gốc / Mới bắt đầu**: Giảm tối đa ký hiệu trừu tượng, dùng 2–3 ví dụ đời thực liên tiếp và bài tập điền khuyết/trắc nghiệm nhận biết trước.
+- **Mất gốc / Mới bắt đầu**: Giảm tối đa ký hiệu trừu tượng, dùng 2-3 ví dụ đời thực liên tiếp và bài tập điền khuyết/trắc nghiệm nhận biết trước.
 - **Trung bình**: Tập trung vào kết nối giữa các khái niệm, bài tập vận dụng đổi ngữ cảnh và phát hiện lỗi sai thường gặp.
 - **Nâng cao / Ôn thi**: Đẩy lên mức Phân tích & Đánh giá (Bloom), luyện biến thể đề khó và tối ưu hóa cách giải.
 - **Học sinh cần ôn cấp tốc**: Tập trung vào bản đồ khái niệm cốt lõi (80/20), lỗi mất điểm phổ biến và bộ câu hỏi Active Recall trọng tâm.

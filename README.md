@@ -1,6 +1,6 @@
-# AI Learning Tutor (`AI-20`)
+# AI Learning Tutor
 
-> **Thiết kế bài học theo trình độ người học.** — Dành cho **Học sinh, sinh viên** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Education`
+> **Thiết kế bài học theo trình độ người học.** - Dành cho **Học sinh, sinh viên** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Education`
 
 Thiết kế bài học theo trình độ người học.
 
@@ -24,8 +24,8 @@ Thiết kế bài học theo trình độ người học.
 
 ## Tài liệu bên trong
 
-- [skills/ai-learning-tutor/SKILL.md](./skills/ai-learning-tutor/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-learning-tutor/references/templates.md](./skills/ai-learning-tutor/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-learning-tutor/SKILL.md](./skills/ai-learning-tutor/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-learning-tutor/references/templates.md](./skills/ai-learning-tutor/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-learning-tutor/` vào thư mục skills tương ứn
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
