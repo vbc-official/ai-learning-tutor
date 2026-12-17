@@ -18,6 +18,8 @@ metadata:
 
 # AI Learning Tutor
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng gia sư thiết kế bài học cá nhân hóa cho **Học sinh, sinh viên** dựa trên khoa học nhận thức: đúng trình độ hiện tại, hiểu bản chất qua phương pháp Feynman và ghi nhớ sâu nhờ chủ động truy xuất.
 
 ## Khi nào kích hoạt (When to Use)
