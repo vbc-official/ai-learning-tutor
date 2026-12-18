@@ -1,7 +1,7 @@
 ---
 name: ai-learning-tutor
 description: >-
-  Use when applying AI Learning Tutor: >
+  Use when you need to design adaptive lessons tailored to learner level | Kích hoạt khi cần thiết kế bài học theo trình độ người học.
 ---
 
 # AI Learning Tutor

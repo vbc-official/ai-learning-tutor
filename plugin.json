@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-learning-tutor",
   "homepage": "https://github.com/vbc-official",
-  "description": "Design adaptive lessons tailored to learner level. Thiết kế bài học theo trình độ người học. Target: Students / Học sinh, sinh viên.",
+  "description": "Design adaptive lessons tailored to learner level | Thiết kế bài học theo trình độ người học",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng cần thiết kế bài học hoặc lộ trình tự học phù hợp với trình độ hiện tại (mất gốc, trung bình, nâng cao)",

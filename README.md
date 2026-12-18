@@ -56,6 +56,14 @@ Copy `skills/ai-learning-tutor/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Cần giải thích khái niệm khó một cách trực quan, dễ hiểu (Scaffolding & Kỹ thuật Feynman)"*
 - *"Cần tạo bài tập chủ động nhớ lại (Active Recall), câu hỏi trắc nghiệm/tự luận phân tầng theo Thang Bloom và lịch lặp lại ngắt quãng (Spaced Repetition)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Design adaptive lessons tailored to learner level
+- **Target Audience:** Students
+- **Operating Manual:** See [skills/ai-learning-tutor/SKILL.md](./skills/ai-learning-tutor/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-learning-tutor to design adaptive lessons tailored to learner level."*
+
 ---
 
 ## License / Giấy phép
