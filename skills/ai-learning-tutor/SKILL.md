@@ -1,19 +1,7 @@
 ---
 name: ai-learning-tutor
-description: >
-  Thiết kế bài học cá nhân hóa theo trình độ người học: chẩn đoán năng lực, phân tầng mục tiêu Bloom, giảng giải Feynman, bài tập Active Recall / Spaced Repetition và rubric phản hồi thích ứng.
-  Use when designing personalized lessons, diagnosing learner level, explaining complex concepts simply (Feynman), or building active recall and spaced repetition study plans.
-metadata:
-  code: AI-20
-  title: "AI Learning Tutor"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Học sinh, sinh viên"
-  score: 5
-  menu_categories:
-    - "Popular"
-    - "Education"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Learning Tutor: >
 ---
 
 # AI Learning Tutor
